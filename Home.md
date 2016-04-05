@@ -10,10 +10,10 @@ Usage of quotaChecker:
 
 quotaChecker.exe $PATH $WARNING $CRITICAL
 
-$PATH -> C:\Folder
-$WARNING -> 90 (90% space left)
-$CRITICAL -> 95 (95% space left)
+$PATH -> C:\Folder<br>
+$WARNING -> 90 (90% space used)<br>
+$CRITICAL -> 95 (95% space used)<br>
 
-quotaChecker.exe C:\Folder 90 95");
+quotaChecker.exe C:\Folder 90 95
 
 Output -> OK - c:\folder -> 6,79GB/35,00GB | 'c:\folder'=6957MB;32256;34048
