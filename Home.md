@@ -3,7 +3,7 @@
 This is a small Nagiosplugin which should help you checking your quotas.
 It provides performancedata.
 
-FS-Resource-Manager must be installed.
+FS-Resource-Manager must be installed.<br>
 .NET Framework 4.5.2 must be installed.
 
 --
