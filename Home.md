@@ -22,3 +22,7 @@ Output -> OK - c:\folder -> 6,79GB/35,00GB | 'c:\folder'=6957MB;32256;34048
 
 
 Get the binarys from SourcForge https://sourceforge.net/projects/quotachecker/files/
+
+--
+
+**Comments / improvements are welcome. **
